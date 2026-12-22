@@ -5,12 +5,12 @@ A client-side Fabric mod that places the block you are holding under you, so you
 ## Install
 
 1. Install [Fabric Loader](https://fabricmc.net/use/installer/) for Minecraft Java 26.3. Fabric API is not needed.
-2. Download `bridge-mod-1.1.0-26.3.jar` from [Releases](https://github.com/gosho569/bridge-mod-26.3/releases/latest).
+2. Download `bridge-mod-1.2.0-26.3.jar` from [Releases](https://github.com/gosho569/bridge-mod-26.3/releases/latest).
 3. Put it in your `mods` folder.
 
 ## How to use
 
-Hold a block and press **V** to start. Press **V** again to stop.
+Hold a block and press **V** to start. Press **V** again to stop. While it is on, you see **Auto Bridge: ON** above the hotbar.
 
 Many multiplayer servers do not allow mods like this and can ban you for using it.
 
