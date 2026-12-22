@@ -7,7 +7,7 @@ A client-side Fabric mod that places the block you are holding under you, so you
 ## Install
 
 1. Install [Fabric Loader](https://fabricmc.net/use/installer/) for Minecraft Java 26.3. Fabric API is not needed.
-2. Download `bridge-mod-1.2.0-26.3.jar` from [Releases](https://github.com/gosho569/bridge-mod-26.3/releases/latest).
+2. Download `bridge-mod-1.2.0-26.3.jar` from [Releases](https://github.com/gosho569/auto-bridge-fabric-26.3/releases/latest).
 3. Put it in your `mods` folder.
 
 ## How to use
