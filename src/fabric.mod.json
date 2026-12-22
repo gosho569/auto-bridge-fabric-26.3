@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "bridge-mod",
-	"version": "1.1.0+26.3",
+	"version": "1.2.0+26.3",
 	"name": "Auto Bridge+",
 	"description": "Press V to start or stop: places the block you are holding under you. Unofficial rewrite for Minecraft Java 26.3, original by ProHacker888.",
 	"authors": [
