@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "bridge-mod",
+	"version": "1.1.0+26.3",
+	"name": "Auto Bridge+",
+	"description": "Press V to start or stop: places the block you are holding under you. Unofficial rewrite for Minecraft Java 26.3, original by ProHacker888.",
+	"authors": [
+		"ProHacker888"
+	],
+	"contact": {
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/atbr"
+	},
+	"license": "MIT",
+	"icon": "assets/bridge/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.bridge.client.BridgeModClient"
+		]
+	},
+	"mixins": [
+		"bridge-mod.client.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	}
+}
