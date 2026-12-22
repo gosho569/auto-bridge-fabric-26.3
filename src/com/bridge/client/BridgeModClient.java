@@ -2,11 +2,13 @@ package com.bridge.client;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import net.fabricmc.api.ClientModInitializer;
+import net.minecraft.ChatFormatting;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.network.chat.Component;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.player.Input;
 import net.minecraft.world.item.BlockItem;
@@ -24,8 +26,13 @@ public final class BridgeModClient implements ClientModInitializer {
     /** After falling further than this, a block is placed without checking the space first. */
     private static final double RESCUE_FALL_DISTANCE = 2.5;
 
+    /** Shown above the hotbar while the mod is on. The game fades it out after 3 seconds, so it is sent again every second. */
+    private static final Component ON_TEXT = Component.literal("Auto Bridge: ON").withStyle(ChatFormatting.GREEN);
+    private static final int TEXT_INTERVAL_TICKS = 20;
+
     private static KeyMapping toggleKey;
     private static boolean active;
+    private static int ticksUntilText;
 
     @Override
     public void onInitializeClient() {
@@ -44,10 +51,22 @@ public final class BridgeModClient implements ClientModInitializer {
 
         while (toggleKey.consumeClick()) {
             active = !active;
+            ticksUntilText = 0;
+            if (!active) {
+                client.gui.hud.setOverlayMessage(Component.empty(), false);
+            }
         }
 
         if (active) {
+            showText(client);
             bridge(client, player);
+        }
+    }
+
+    private static void showText(Minecraft client) {
+        if (ticksUntilText-- <= 0) {
+            client.gui.hud.setOverlayMessage(ON_TEXT, false);
+            ticksUntilText = TEXT_INTERVAL_TICKS - 1;
         }
     }
 
