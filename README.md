@@ -13,5 +13,3 @@ A client-side Fabric mod that places the block you are holding under you, so you
 Hold a block and press **V** to start. Press **V** again to stop. While it is on, you see **Auto Bridge: ON** above the hotbar.
 
 Many multiplayer servers do not allow mods like this and can ban you for using it.
-
-## Credits
