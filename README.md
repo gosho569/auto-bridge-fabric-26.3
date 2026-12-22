@@ -15,5 +15,3 @@ Hold a block and press **V** to start. Press **V** again to stop. While it is on
 Many multiplayer servers do not allow mods like this and can ban you for using it.
 
 ## Credits
-
-Unofficial rewrite of [Auto Bridge+](https://www.curseforge.com/minecraft/mc-mods/atbr) by **ProHacker888**. MIT license, like the original.
